@@ -1,3 +1,3 @@
 Welcome to the SimpleNewsReader wiki!
 
-<a href="people.cs.clemson.edu/~bhglove">Click here for a full description</a>
+<a href="http://people.cs.clemson.edu/~bhglove/CPSC4620/assignment2.html">Click here for a full description</a>
